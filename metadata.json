@@ -1,0 +1,6 @@
+{
+  "name": "سبحة إلكترونية إسلامية",
+  "description": "تطبيق سبحة إلكترونية إسلامية بتصميم أنيق للأذكار والتسبيح مع عداد إلكتروني وخاصية يوم جديد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
